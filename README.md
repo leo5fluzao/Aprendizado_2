@@ -4,7 +4,7 @@ Projeto da disciplina EEL891 (Introdução ao Aprendizado de Máquina) — UFRJ 
 
 ## Objetivo
 
-Construir um classificador binário para prever se um solicitante de crédito será bom pagador (`inadimplente = 0`) ou ficará inadimplente (`inadimplente = 1`), usando dados históricos de 20.000 solicitações.
+Construir um regressor para prever o preço de venda de imóveis (preco), avaliado por RMSPE, usando dados históricos de 4.683 imóveis de treino (e 2.001 de teste) com características físicas, localização e diferenciais de infraestrutura.
 
 ## Competição Kaggle 
 `eel-891-2026-02-trabalho-1` *https://www.kaggle.com/competitions/eel-891-2026-02-trabalho-2*
