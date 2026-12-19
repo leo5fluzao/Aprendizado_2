@@ -28,8 +28,8 @@ pip install pandas numpy scikit-learn catboost lightgbm xgboost openpyxl
 python -m src.eda
 
 # 3. Executar os modelos e gerar as submissões em submissions/
-python -m src.train_stacking_v3
-python -m src.train_ensemble_v4
+python -m src.blend_v6_v8
+python -m src.code_v8
 ```
 
 ## Tecnologias
