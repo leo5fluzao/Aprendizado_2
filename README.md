@@ -1,4 +1,4 @@
-# EEL891 — Classificador de Aprovação de Crédito
+# EEL891 —  Preditor de Preços de Imóveis
 
 Projeto da disciplina EEL891 (Introdução ao Aprendizado de Máquina) — UFRJ — 2026-2
 
