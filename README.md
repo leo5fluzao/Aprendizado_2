@@ -7,7 +7,7 @@ Projeto da disciplina EEL891 (Introdução ao Aprendizado de Máquina) — UFRJ 
 Construir um classificador binário para prever se um solicitante de crédito será bom pagador (`inadimplente = 0`) ou ficará inadimplente (`inadimplente = 1`), usando dados históricos de 20.000 solicitações.
 
 ## Competição Kaggle 
-`eel-891-2026-02-trabalho-1` *https://www.kaggle.com/competitions/eel-891-2026-02-trabalho-1-edicao-2/overview*
+`eel-891-2026-02-trabalho-1` *https://www.kaggle.com/competitions/eel-891-2026-02-trabalho-2*
 
 
 ## Estrutura
